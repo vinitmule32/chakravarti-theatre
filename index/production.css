@@ -1,0 +1,370 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+
+  /* background watermark logo */
+
+  background-image: url("media/TCT logo2.png");
+  background-size: 40%;
+  background-position: center 120px;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* ============================= */
+/* PRODUCTION PAGE BACKGROUND */
+/* ============================= */
+
+.production-background {
+  position: relative;
+  background-color: #ddd;
+  /* background-image: url("media/production-background-image.jpg"); */
+  background-size: cover;
+  background-position: center;
+
+  padding: 48px 0;
+}
+
+.production-background {
+  position: relative;
+  /* background-image: url("media/production-background-image.jpg"); */
+  background-color: #ddd;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 48px 0;
+}
+
+/* ensure content appears above overlay */
+
+.production-background > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================= */
+/* TABS */
+/* ============================= */
+
+.prod-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.tab-btn {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #444;
+
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  background: #333;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* ============================= */
+/* SEARCH */
+/* ============================= */
+
+.prod-search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.prod-search-container input {
+  width: min(90%, 420px);
+  padding: 10px 14px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  outline: none;
+  font-size: 15px;
+  background: white;
+  color: #333;
+
+  transition: 0.2s;
+}
+
+.prod-search-container input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 6px rgba(22, 163, 74, 0.3);
+}
+
+/* ============================= */
+/* SHOW LIST */
+/* ============================= */
+
+.production-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 30px;
+  padding: 20px;
+
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ============================= */
+/* SHOW CARD */
+/* ============================= */
+
+.production-item {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  gap: 20px;
+
+  padding: 24px;
+
+  background: white;
+  border: 1px solid #ddd;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+
+  position: relative;
+}
+
+.production-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================= */
+/* IMAGE */
+/* ============================= */
+
+.prod-image {
+  flex: 1 1 250px;
+  max-width: 350px;
+}
+
+.prod-image img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* ============================= */
+/* INFO */
+/* ============================= */
+
+.prod-info {
+  flex: 2 1 400px;
+  color: #555;
+}
+
+.production-item h3 {
+  font-size: 1.4em;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* alternate card layout */
+
+.production-item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+/* ============================= */
+/* UPCOMING BADGE */
+/* ============================= */
+
+.production-item[data-type="upcoming"] {
+  border-left: 6px solid #16a34a;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fffa 100%);
+}
+
+.production-item[data-type="upcoming"]::before {
+  content: "UPCOMING";
+
+  position: absolute;
+  top: -12px;
+  left: 18px;
+
+  background: #16a34a;
+  color: white;
+
+  padding: 6px 10px;
+  border-radius: 999px;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+
+  box-shadow: 0 6px 14px rgba(22, 163, 74, 0.12);
+}
+
+.show-meta {
+  margin-top: 8px;
+
+  font-size: 14px;
+
+  color: #444;
+
+  font-weight: 500;
+}
+
+/* ============================= */
+/* OLD SHOW BADGE */
+/* ============================= */
+
+.production-item[data-type="old"] {
+  border-left: 6px solid #9ca3af;
+
+  background: linear-gradient(180deg, #ffffff 0%, #fbfbfb 100%);
+  opacity: 0.95;
+}
+
+.production-item[data-type="old"]::before {
+  content: "PAST SHOW";
+
+  position: absolute;
+  top: -12px;
+  left: 18px;
+
+  background: #6b7280;
+  color: white;
+
+  padding: 6px 10px;
+  border-radius: 999px;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+.show-date-badge {
+  position: absolute;
+
+  top: -12px;
+  right: 18px;
+
+  background: #2563eb;
+  color: white;
+
+  padding: 6px 10px;
+
+  border-radius: 999px;
+
+  font-size: 0.72rem;
+
+  font-weight: 700;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+#sort-shows {
+  margin-left: 12px;
+  padding: 10px 14px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  font-size: 14px;
+
+  background: white;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* SHOW MODAL */
+/* ============================= */
+
+.show-modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.7);
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.show-modal-content{
+background:white;
+padding:30px;
+border-radius:12px;
+max-width:600px;
+width:90%;
+text-align:center;
+position:relative;
+}
+
+.show-modal-content img{
+width:100%;
+max-height:300px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.close-btn{
+position:absolute;
+right:15px;
+top:10px;
+font-size:28px;
+cursor:pointer;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 800px) {
+  .production-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .prod-image,
+  .prod-info {
+    max-width: 100%;
+  }
+
+  .production-item[data-type="upcoming"]::before,
+  .production-item[data-type="old"]::before {
+    position: static;
+    display: inline-block;
+    margin-bottom: 10px;
+
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .tab-btn {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+}

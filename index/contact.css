@@ -1,0 +1,74 @@
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  min-height: 70vh;
+}
+
+.contact-box {
+  background: white;
+
+  width: 90%;
+  max-width: 900px;
+
+  padding: 40px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.contact-box h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.contact-box p {
+  font-size: 18px;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+.contact-box a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .contact-box {
+    padding: 30px;
+    max-width: 600px;
+  }
+
+  .contact-box h2 {
+    font-size: 24px;
+  }
+
+  .contact-box p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-box {
+    padding: 25px;
+  }
+
+  .contact-box p {
+    font-size: 15px;
+  }
+}

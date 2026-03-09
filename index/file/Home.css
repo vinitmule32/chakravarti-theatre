@@ -1,0 +1,159 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px;;
+}
+
+.nav-logo {
+    flex: 1;
+}
+.logo {
+    background-image: url('media/TCT logo1.png');
+    background-size: cover;
+    height: 90px;
+    width: 90px;
+}
+.border {
+    border: 1.5px solid transparent;
+}
+.nav-search-container {
+    display: flex;
+    justify-content: center;
+    flex: 2;
+}
+.nav-search {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex: 2;
+}
+.search-select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+.search-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-left: none;
+    flex: 1;
+    outline: none;
+}
+.search-icon {
+    background-color: #444;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-left: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+.search-icon i {
+    color: white;
+}
+.social-icons {
+    display: flex;
+    justify-content: space-around;
+    flex: 1;
+}
+.panel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #444;
+    padding: 10px;
+}
+.panel .social-icons {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+.panel button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #555;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.panel button:hover {
+    background-color: #666;
+}
+.slideshow-container {
+    max-width: 100%;
+    height: 100vh;
+    position: relative;
+    margin: auto;
+}
+.mySlides {
+    display: none;
+}
+.fullscreen-image {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.text {
+    color: #f2f2f2;
+    font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+}
+.numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+.dot {
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+.active {
+    background-color: #717171;
+}
+.fade {
+    animation-name: fade;
+    animation-duration: 2s;
+}
+@keyframes fade {
+    from {opacity: 0.4} 
+    to {opacity: 1}
+}
+@media only screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .nav-logo, .nav-search, .social-icons {
+        width: 100%;
+        text-align: center;
+        margin: 5px 0;
+    }
+    .panel {
+        flex-direction: column;
+    }
+    .panel button {
+        margin: 5px 0;
+    }
+    .text {
+        font-size: 12px;
+    }
+}
+@media only screen and (max-width: 300px) {
+    .text {
+        font-size: 11px;
+    }
+}

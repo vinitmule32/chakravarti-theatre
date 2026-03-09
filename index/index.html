@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>The Chakravarti Theatre</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="footer.css">
+
+</head>
+
+
+<body class="m-0 p-0 box-border bg-white text-gray-900 min-h-screen">
+
+
+  <!-- HEADER -->
+
+  <header class="bg-gray-800 text-white w-full">
+
+    <div class="flex items-center justify-between p-4 w-full">
+
+      <div class="flex items-center space-x-2">
+
+        <div class="h-16 w-16 bg-cover" style="background-image:url('media/TCT logo1.png');"></div>
+
+        <span class="text-xl font-semibold">
+          The Chakravarti Theatre
+        </span>
+
+      </div>
+
+
+      <nav class="hidden md:flex items-center space-x-3 ml-auto">
+
+        <a href="index.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Home</a>
+
+        <a href="production.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Production</a>
+        
+        <a href="about.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">About Us</a>
+
+        <a href="contact.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Contact</a>
+
+
+        <div class="flex items-center space-x-2 ml-4">
+
+          <a href="https://www.instagram.com/the_chakravartitheatre?igsh=MW43bmtjZmNzb21zOA==">
+            <img src="media/insta2.png" class="h-8 w-8">
+          </a>
+
+          <a href="https://www.facebook.com/Chakravartitheatre">
+            <img src="media/facelogo.png" class="h-8 w-8">
+          </a>
+
+          <a href="https://www.youtube.com/@TheChakravartiTheatre">
+            <img src="media/youtube2.png" class="h-8 w-8">
+          </a>
+
+          <a href="https://x.com/grouptct">
+            <img src="media/x2.png" class="h-8 w-8">
+          </a>
+
+        </div>
+
+      </nav>
+
+
+      <button id="menu-btn" class="md:hidden text-2xl ml-auto">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </div>
+
+
+    <div id="mobile-menu" class="hidden flex-col space-y-1 md:hidden bg-gray-700 px-4 pb-4 w-full">
+
+      <a href="index.html" class="block px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Home</a>
+
+      <a href="about.html" class="block px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">About Us</a>
+
+      <a href="production.html" class="block px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Production</a>
+
+      <a href="contact.html" class="block px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Contact</a>
+
+    </div>
+
+  </header>
+
+
+  <!-- SLIDESHOW -->
+
+  <main class="w-screen h-[40vh] md:h-screen m-0 p-0">
+
+    <div class="relative w-full h-full overflow-hidden bg-black">
+
+      <div class="mySlides absolute inset-0 hidden">
+        <img src="media/slide1.jpg" class="w-full h-full object-cover" />
+        <div class="slide-caption">Meri Shaadi Karao</div>
+      </div>
+
+      <div class="mySlides absolute inset-0 hidden">
+        <img src="media/slide2.jpg" class="w-full h-full object-cover" />
+        <div class="slide-caption">Hay Mera Dil</div>
+      </div>
+
+      <div class="mySlides absolute inset-0 hidden">
+        <img src="media/slide3.jpg" class="w-full h-full object-cover" />
+        <div class="slide-caption">Tajmahal Ka Tender</div>
+      </div>
+
+      <div class="mySlides absolute inset-0 hidden">
+        <img src="media/slide4.jpg" class="w-full h-full object-cover" />
+        <div class="slide-caption">Maya</div>
+      </div>
+
+    </div>
+
+
+    <!-- <div class="absolute bottom-2 left-1/2 -translate-x-1/2 z-20">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div> -->
+
+  </main>
+
+
+  <div id="footer"></div>
+
+  <script src="loadFooter.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>

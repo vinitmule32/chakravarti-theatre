@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: #1f2937;
+
+  background-color: #ddd;
+
+  /* background-image: url("media/production-background-image.jpg"); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  position: relative;
+}
+
+/* overlay for readability */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.86);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* keep content above overlay */
+
+header,
+.about,
+#footer {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ABOUT CARD */
+
+.about {
+  background: white;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  max-width: 1000px;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* paragraphs */
+
+.about p {
+  max-width: 860px;
+
+  margin: auto;
+
+  margin-bottom: 18px;
+
+  color: #333;
+}
+
+
+@media (max-width: 900px) {
+  .about {
+    max-width: 700px;
+    padding: 32px;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .about {
+    margin: 30px 15px;
+    padding: 24px;
+  }
+
+  .about p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 400px) {
+  .about {
+    padding: 20px;
+  }
+
+  .about p {
+    font-size: 0.9rem;
+  }
+}
+
+/* prevent fixed background issue on phones */
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+}

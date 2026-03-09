@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Chakravarti Theatre</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="production.css">
+
+</head>
+
+<body>
+
+  <header class="bg-gray-800 text-white w-full">
+
+    <div class="flex items-center justify-between p-4 w-full">
+
+      <div class="flex items-center space-x-2">
+
+        <div class="h-16 w-16 bg-cover" style="background-image:url('media/TCT logo1.png');"></div>
+
+        <span class="text-xl font-semibold">
+          The Chakravarti Theatre
+        </span>
+
+      </div>
+
+      <nav class="hidden md:flex items-center space-x-3 ml-auto">
+
+        <a href="index.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Home</a>
+        <a href="production.html" class="px-3 py-2 rounded bg-gray-900">Production</a>
+        <a href="about.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">About Us</a>
+        <a href="contact.html" class="px-3 py-2 rounded bg-gray-600 hover:bg-gray-500">Contact</a>
+
+      </nav>
+      <div class="flex items-center space-x-2 ml-4">
+
+        <a href="https://www.instagram.com/the_chakravartitheatre?igsh=MW43bmtjZmNzb21zOA==">
+          <img src="media/insta2.png" class="h-8 w-8">
+        </a>
+
+        <a href="https://www.facebook.com/Chakravartitheatre">
+          <img src="media/facelogo.png" class="h-8 w-8">
+        </a>
+
+        <a href="https://www.youtube.com/@TheChakravartiTheatre">
+          <img src="media/youtube2.png" class="h-8 w-8">
+        </a>
+
+        <a href="https://x.com/grouptct">
+          <img src="media/x2.png" class="h-8 w-8">
+        </a>
+
+      </div>
+    </div>
+
+  </header>
+
+
+  <main class="production-background">
+
+
+    <div class="prod-tabs">
+
+      <button class="tab-btn active" data-filter="upcoming">
+        Upcoming Shows
+      </button>
+
+      <button class="tab-btn" data-filter="all">
+        All Shows
+      </button>
+
+    </div>
+
+
+    <div class="prod-search-container">
+
+      <input id="prod-search" type="text" placeholder="Search shows...">
+
+      <select id="sort-shows">
+        <option value="latest">Latest Shows</option>
+        <option value="oldest">Oldest Shows</option>
+      </select>
+
+    </div>
+
+
+
+    <div class="production-list">
+
+      <!-- SHOW 1 -->
+
+      <div class="production-item" data-type="upcoming" data-date="2026-03-08" data-time="19:00" data-price="₹120" data-poster="media/slide1.jpg" data-description="A hilarious comedy about a wedding gone wrong.">
+
+        <div class="prod-image">
+          <img src="media/slide1.jpg">
+        </div>
+
+        <div class="prod-info">
+          <h3>Meri Shaadi Karao</h3>
+          <p>A hilarious comedy about a wedding gone wrong.</p>
+          <p class="ticket-price">🎟 Ticket Price: ₹120</p>
+        </div>
+
+      </div>
+
+
+      <!-- SHOW 2 -->
+
+      <div class="production-item" data-type="upcoming" data-date="2026-05-10" data-time="18:30" data-price="₹100" data-poster="media/slide2.jpg" data-description="A romantic drama exploring love and loss.">
+
+        <div class="prod-image">
+          <img src="media/slide2.jpg">
+        </div>
+
+        <div class="prod-info">
+          <h3>Hay Mera Dil</h3>
+          <p>A romantic drama exploring love and loss.</p>
+          <p class="ticket-price">🎟 Ticket Price: ₹100</p>
+        </div>
+
+      </div>
+
+
+      <!-- SHOW 3 -->
+
+      <div class="production-item" data-type="old" data-date="2026-01-10" data-time="18:30" data-price="₹150" data-poster="media/slide3.jpg" data-description="A satirical play about bureaucracy and romance.">
+
+        <div class="prod-image">
+          <img src="media/slide3.jpg">
+        </div>
+
+        <div class="prod-info">
+          <h3>Tajmahal Ka Tender</h3>
+          <p>A satirical take on bureaucracy and romance.</p>
+          <p class="ticket-price">🎟 Ticket Price: ₹150</p>
+        </div>
+
+      </div>
+
+
+      <!-- SHOW 4 -->
+
+      <div class="production-item" data-type="old" data-date="2026-02-10" data-time="18:30" data-price="Free" data-poster="media/slide4.jpg" data-description="A mystical journey through time and memory.">
+
+        <div class="prod-image">
+          <img src="media/slide4.jpg">
+        </div>
+
+        <div class="prod-info">
+          <h3>Maya</h3>
+          <p>A mystical journey through time and memory.</p>
+          <p class="ticket-price">🎟 Ticket Price: Free</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- SHOW DETAILS MODAL -->
+
+    <div id="showModal" class="show-modal">
+      <div class="show-modal-content">
+        <span class="close-btn">&times;</span>
+        <img id="modalPoster">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDate"></p>
+        <p id="modalPrice"></p>
+        <p id="modalDescription"></p>
+      </div>
+
+    </div>
+
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="production.js"></script>
+  <script src="loadFooter.js"></script>
+
+</body>
+
+</html>

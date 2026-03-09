@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chakravarti Theatre</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="Home.css">
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      <div class="nav-logo border">
+        <div class="logo"></div>
+      </div>
+
+    </div>
+    <div class="panel">
+      <button class="home">Home</button>
+      <a href="../about.html"><button class="about">About Us</button></a>
+      <a href="../production.html"><button class="production">Production</button></a>
+      <a href="../contact.html"><button class="contact">Contact</button></a>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/thechakravartitheatre/"><img src="../media/insta2.png" height="40px" width="40px"></a>
+        <a href="https://www.facebook.com/Chakravartitheatre"><img src="../media/facelogo.png" height="40px" width="40px"></a>
+        <a href="https://www.youtube.com/@TheChakravartiTheatre"><img src="../media/youtube2.png" height="40px" width="40px"></a>
+        <a href="https://x.com/grouptct"><img src="../media/x2.png" height="40px" width="40px"></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="slideshow-container">
+      <div class="mySlides fade">
+        <div class="numbertext">1 / 4</div>
+        <img src="../media/slide1.jpg" class="fullscreen-image">
+        <div class="text">Meri Shaadi Karao</div>
+      </div>
+      <div class="mySlides fade">
+        <div class="numbertext">2 / 4</div>
+        <img src="../media/slide2.jpg" class="fullscreen-image">
+        <div class="text">Hay mera dil</div>
+      </div>
+      <div class="mySlides fade">
+        <div class="numbertext">3 / 4</div>
+        <img src="../media/slide3.jpg" class="fullscreen-image">
+        <div class="text">Tajmahal ka tender</div>
+      </div>
+      <div class="mySlides fade">
+        <div class="numbertext">4 / 4</div>
+        <img src="../media/slide4.jpg" class="fullscreen-image">
+        <div class="text">Maya</div>
+      </div>
+    </div>
+    <div class="dots-container" style="text-align:center">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </main>
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let i;
+      let slides = document.getElementsByClassName("mySlides");
+      let dots = document.getElementsByClassName("dot");
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {
+        slideIndex = 1
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active";
+      setTimeout(showSlides, 4000); // Change image every 4 seconds
+    }
+  </script>
+  <footer>
+    <main>
+      <div class="T&C"></div>
+    </main>
+  </footer>
+
+</body>
+
+</html>
