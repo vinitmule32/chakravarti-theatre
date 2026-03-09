@@ -1,33 +1,30 @@
 // Mobile Menu Toggle
-const menuBtn = document.getElementById('menu-btn');
-const mobileMenu = document.getElementById('mobile-menu');
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
 
-menuBtn.addEventListener('click', () => {
-  mobileMenu.classList.toggle('hidden');
-});
+if (menuBtn && mobileMenu) {
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+}
 
-
-// ===============================
 // Slideshow Logic
-// ===============================
-
 let slideIndex = 0;
-const slides = document.querySelectorAll('.mySlides');
-const dots = document.querySelectorAll('.dot');
+const slides = document.querySelectorAll(".mySlides");
+const dots = document.querySelectorAll(".dot");
 
 function showSlide(index) {
-
   slides.forEach((slide, i) => {
-
     if (i === index) {
-      slide.classList.remove('hidden');
+      slide.classList.remove("hidden");
     } else {
-      slide.classList.add('hidden');
+      slide.classList.add("hidden");
     }
 
-    dots[i].classList.toggle('bg-gray-800', i === index);
-    dots[i].classList.toggle('bg-gray-400', i !== index);
-
+    if (dots[i]) {
+      dots[i].classList.toggle("bg-gray-800", i === index);
+      dots[i].classList.toggle("bg-gray-400", i !== index);
+    }
   });
 
   slideIndex = index;
@@ -38,12 +35,13 @@ function nextSlide() {
   showSlide(nextIndex);
 }
 
-showSlide(0);
-setInterval(nextSlide, 4000);
+if (slides.length > 0) {
+  showSlide(0);
+  setInterval(nextSlide, 4000);
+}
 
 dots.forEach((dot, i) => {
-  dot.addEventListener('click', () => {
+  dot.addEventListener("click", () => {
     showSlide(i);
   });
 });
-
